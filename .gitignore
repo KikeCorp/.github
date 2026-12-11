@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Secrets and credentials
+*.secrets.json
+secrets/
+credentials/
+
+# Local configuration
+*.local.json
+*.local.ps1
+
+# Logs
+*.log
